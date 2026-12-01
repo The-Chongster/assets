@@ -10,7 +10,10 @@
   table { border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; width: 100%; max-width: 700px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
   th { background: #f9fafb; padding: 10px 16px; text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #9ca3af; border-bottom: 1px solid #e5e7eb; }
   [hidden] { display: none !important; }
-  .tabs { margin: 0 0 20px; }
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); padding: 20px 24px; width: 100%; max-width: 700px; box-sizing: border-box; margin: 0 0 24px; }
+  .card ol { font-size: 13px; color: #353b4a; line-height: 1.8; margin: 0; padding-left: 20px; }
+  .card ol li + li { margin-top: 6px; }
+  .tabs { margin: 0 0 16px; }
   .tab { font-family: inherit; font-size: 13px; padding: 7px 16px; margin-right: 6px; border: 1px solid #d8dde6; background: #fff; color: #6b7280; border-radius: 6px; cursor: pointer; }
   .tab:hover { border-color: #2675f7; color: #2675f7; }
   .tab[aria-selected="true"] { background: #2675f7; border-color: #2675f7; color: #fff; }
@@ -20,12 +23,13 @@
   <h1><span data-lang="en">CHONGSTER Email Signatures</span><span data-lang="vi" hidden>Chữ ký Email CHONGSTER</span></h1>
   <p><span data-lang="en">How to update your signature in Gmail</span><span data-lang="vi" hidden>Cách cập nhật chữ ký của bạn trong Gmail</span></p>
 
+  <div class="card">
   <div class="tabs" role="tablist">
     <button type="button" class="tab" role="tab" data-set="en" aria-selected="true">English</button>
     <button type="button" class="tab" role="tab" data-set="vi" aria-selected="false">Tiếng Việt</button>
   </div>
 
-  <ol data-lang="en" style="font-size:13px;color:#353b4a;line-height:1.8;max-width:600px;margin:0 0 24px;padding-left:20px;">
+  <ol data-lang="en">
     <li>Go to <strong>Gmail → Settings → See all settings → General → Signature</strong></li>
     <li><strong>Delete your existing signature</strong>, including any disclaimer – the disclaimer will now be appended automatically</li>
     <li>Click your name below to open your signature file, then press <strong>Cmd+A</strong> to select all, then <strong>Cmd+C</strong> to copy</li>
@@ -34,7 +38,7 @@
     <li>Underneath the signature editor, always tick <strong>Insert signature before quoted text in replies and remove the "--" line that precedes it</strong> – this keeps your signature directly under your reply rather than at the bottom of the whole conversation</li>
   </ol>
 
-  <ol data-lang="vi" hidden style="font-size:13px;color:#353b4a;line-height:1.8;max-width:600px;margin:0 0 24px;padding-left:20px;">
+  <ol data-lang="vi" hidden>
     <li>Vào <strong>Gmail → Settings → See all settings → General → Signature</strong> (Gmail → Cài đặt → Xem tất cả chế độ cài đặt → Chung → Chữ ký)</li>
     <li><strong>Xoá chữ ký hiện tại của bạn</strong>, bao gồm cả phần disclaimer – từ nay disclaimer sẽ được tự động thêm vào</li>
     <li>Nhấp vào tên bạn trong bảng bên dưới để mở tệp chữ ký, nhấn <strong>Cmd+A</strong> để chọn tất cả, rồi <strong>Cmd+C</strong> để sao chép</li>
@@ -42,6 +46,8 @@
     <li><strong>Số điện thoại:</strong> nếu bạn muốn hiển thị số của mình, hãy thay số mẫu bằng số thật – nhớ cập nhật cả liên kết phía sau số (nhấp chuột phải vào số → Edit link / Chỉnh sửa liên kết) cho khớp, ví dụ <em>+84 123 456 789</em> thành <em>tel:+84123456789</em> – nếu không, hãy xoá toàn bộ dòng đó trong trình soạn chữ ký</li>
     <li>Bên dưới trình soạn chữ ký, luôn tích vào ô <strong>Insert signature before quoted text in replies and remove the "--" line that precedes it</strong> (Chèn chữ ký trước văn bản trích dẫn trong thư trả lời và xoá dòng "--" phía trước) – để chữ ký nằm ngay dưới nội dung trả lời của bạn thay vì ở cuối toàn bộ cuộc hội thoại</li>
   </ol>
+  </div>
+
   <table>
     <thead><tr><th><span data-lang="en">Name</span><span data-lang="vi" hidden>Tên</span></th><th><span data-lang="en">Role</span><span data-lang="vi" hidden>Chức danh</span></th><th>Email</th></tr></thead>
     <tbody>
